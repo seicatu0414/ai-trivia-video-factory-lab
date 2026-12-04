@@ -1,17 +1,13 @@
-# AI Trivia Video Factory
+# AI Trivia Video Factory Lab
 
-専門用語の奇妙な名前を入口に、語源・歴史・人間心理・社会背景を語る日本語雑学動画の制作仕様書リポジトリ。
+既存の詳細仕様主導方式と、成果要件＋専門 Skills 主導方式を比較する実験用の仕様リポジトリ。動画生成コードは [ai-video-factory-Lab](https://github.com/seicatu0414/ai-video-factory-Lab) にある。本番環境は変更しない。
 
-## ドキュメント
+## 実験の入口
+- [Claude Code 指示](CLAUDE.md)
+- [実験方式・段階](docs/lab/experiment.md)
+- [成果要件・制約](docs/lab/requirements.md)
+- [推奨 Skills と使いどころ](docs/lab/skills.md)
+- [品質・規約ゲート](docs/lab/quality.md)
+- [比較評価計画](docs/lab/evaluation.md)
 
-- [Claude Code の入口](CLAUDE.md)
-- [事業・視聴者・収益化](docs/business/concept.md)
-- [企画・調査・台本](docs/content/topic-selection.md)
-- [映像・音声・編集](docs/production/visual-style.md)
-- [実装方針](docs/engineering/architecture.md)
-
-現段階では仕様書のみを管理します。動画生成コードはまだこのリポジトリに登録していません。
-
-## 原則
-
-長尺（10〜20分）を主商品とし、独立した面白さのあるShorts（30〜60秒・2〜3本）で新規視聴者に届けます。制作は低コストに自動化しますが、題材決定・完成品承認・投稿後分析・戦略決定は人間が担当します。
+旧 docs はベースライン・参考資料として保持。実験方式 C では旧制作方法を強制しない。現時点では実験仕様のみで、Skills インストール、エンジン側変更、動画比較、採用判定は未実施。
