@@ -1,6 +1,6 @@
 # AI Trivia Video Factory Lab
 
-既存の詳細仕様主導方式と、成果要件＋専門 Skills 主導方式を比較する実験用の仕様リポジトリ。動画生成コードは [ai-video-factory-Lab](https://github.com/seicatu0414/ai-video-factory-Lab) にある。本番環境は変更しない。
+成果要件＋専門 Skills で新規動画一組を低コスト制作し、既存作品を参考に実用性を確認する仕様リポジトリ。複数方式の再生成は不要。動画生成コードは [ai-video-factory-Lab](https://github.com/seicatu0414/ai-video-factory-Lab) にある。本番環境は変更しない。
 
 ## 実験の入口
 - [Claude Code 指示](CLAUDE.md)
