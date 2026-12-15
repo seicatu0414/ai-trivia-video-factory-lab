@@ -9,6 +9,9 @@
 - [Skills の選定・使用方法](docs/lab/skills.md)
 - [品質・独自性・規約ゲート](docs/lab/quality.md)
 - [比較評価](docs/lab/evaluation.md)
+- [制作の運用ルール（作業領域・費用承認・中断再開）](docs/lab/production-operations.md)
+- [画風基準: SVGキャラクター × 平面切り絵](docs/lab/svg-cutpaper-style.md)
+- [Discord共有用の軽量版](docs/lab/discord-preview.md)
 
 通常制作は Skills-first（旧C相当）の一組のみ。A/B/Cの比較生成は要求しない。実装着手時には Lab エンジンの README、実際のコード、必要な技術資料を確認する。
 
