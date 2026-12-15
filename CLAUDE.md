@@ -9,6 +9,8 @@
 - [Skills の選定・使用方法](docs/lab/skills.md)
 - [品質・独自性・規約ゲート](docs/lab/quality.md)
 - [比較評価](docs/lab/evaluation.md)
+- [通常制作の進め方・素材管理・Discord確認版](docs/lab/video-production.md)
+- [SVGキャラ基準の飛び出す絵本背景](docs/lab/pop-up-storybook-background-assets.md)
 
 通常制作は Skills-first（旧C相当）の一組のみ。A/B/Cの比較生成は要求しない。実装着手時には Lab エンジンの README、実際のコード、必要な技術資料を確認する。
 
