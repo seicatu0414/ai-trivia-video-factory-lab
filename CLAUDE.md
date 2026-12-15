@@ -12,6 +12,8 @@
 - [通常制作の進め方・素材管理・Discord確認版](docs/lab/video-production.md)
 - [SVGキャラ基準の飛び出す絵本背景](docs/lab/pop-up-storybook-background-assets.md)
 
+各工程では [専用 Skills と導入手順](docs/lab/skills.md#setup) を適用する。必要な Skill・ツール・モデルが使えないときは原因を調べ、未導入ならインストール、故障なら修復して最小入力で再確認する。未導入だけを理由に工程を省かない。
+
 通常制作は Skills-first（旧C相当）の一組のみ。A/B/Cの比較生成は要求しない。実装着手時には Lab エンジンの README、実際のコード、必要な技術資料を確認する。
 
 ## ルールの責務
